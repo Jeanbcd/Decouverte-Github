@@ -11,7 +11,7 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 - les notes,
 - les articles,
 - les rapports et
-- la documentation.
+- la bibliographie.
 - *Facile à convertir* : peut être exporté en HTML, PDF, Word et d’autres formats.
 - *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.
 - Petit mémo [ici](https://www.markdownlang.com/fr/cheatsheet/)
